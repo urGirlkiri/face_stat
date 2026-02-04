@@ -1,0 +1,70 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ / Android Studio related
+*.iml
+*.ipr
+*.iws
+.idea/
+.gradle/
+local.properties
+
+# VS Code related
+.vscode/
+# Note: Uncomment if you want to keep your specific launch settings:
+# !.vscode/launch.json
+
+# Flutter / Dart / Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Android Specifics
+/android/.gradle/
+/android/local.properties
+/android/app/build/
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+# Ignore signing keys (Crucial for security)
+*.jks
+*.keystore
+*.p12
+*.key
+
+# iOS Specifics
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/DerivedData/
+**/ios/.generated/
+**/ios/.pivotal/
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Config/config.json
+**/ios/ServiceDefinitions.json
+**/.xccheckout
+**/.xcworkspace
+
+# Symbolication / Obfuscation
+app.*.symbols
+app.*.map.json
